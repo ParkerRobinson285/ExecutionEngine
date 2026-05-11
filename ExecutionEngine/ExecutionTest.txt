@@ -1,0 +1,7 @@
+x := 5;
+IF x > 5 THEN
+	y := 20;
+ELSE
+	y := x * 20;
+END
+PRINT y;
